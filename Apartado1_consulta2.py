@@ -107,4 +107,4 @@ for poste in postes:
 df = pd.DataFrame(filas)
 
 # Mostrar tabla
-st.dataframe(df, use_container_width=True, height=None)
+st.dataframe(df, width="stretch", height="content")
